@@ -92,5 +92,3 @@ aurak-mis-oef-dashboard/
 
 Collaborative consulting report and dashboard prototype by:
 * **Abdulla Alshehhi** — Business Analytics (BSBA) · GitHub: [@abh14a](https://github.com/abh14a)
-* **Omar Mohammed**
-* **Reem Hassan**
